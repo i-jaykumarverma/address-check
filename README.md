@@ -1,5 +1,7 @@
 # Address check
 
+![tests](https://github.com/i-jaykumarverma/address-check/actions/workflows/tests.yml/badge.svg)
+
 A small Python tool that checks Indian orders before dispatch and marks each one SHIP or HOLD.
 
 It finds:
