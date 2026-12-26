@@ -1,0 +1,7 @@
+order_id,name,phone,address,city,pincode
+S-101,Sample One,9000000001,"12 Garden Road, Near City Park",Bhopal,462001
+S-102,Sample Two,9000000002,"Main Road",Indore,452001
+S-103,Sample Three,90000003,"House 45, Lake View Colony",Jabalpur,482001
+S-104,Sample Four,9000000004,"Flat 7, Green Apartments",Nagpur,44000
+S-105,Sample Five,9000000001,"12 Garden Road, Near City Park",Bhopal,462001
+S-106,Sample Six,9000000006,"Plot 9, Station Road",,482002
